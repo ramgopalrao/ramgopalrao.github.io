@@ -1,0 +1,8 @@
+{
+  "name": "Remix Supply Logistics Tracker",
+  "description": "Multi-phase material supply and logistics tracking system with Customer Details master registry, Excel-style data grid, phase-by-phase logging, and password-authorized deletion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
